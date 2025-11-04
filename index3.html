@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 3</title>
+</head>
+<body>
+<!--  3) Receba o valor do produto (input), sua quantidade (input), forma de pagamento (radio) – débito, pix, crédito.  Calcule e mostre (p) o total a pagar (quantidade multiplicada pelo valor).
+Verifique a forma de pagamento escolhida. Se o valor a pagar for superior ou igual a R$ 1000,00 dê 10% de desconto. Se for escolhido pix será dado um desconto de 10% sobre o total calculado. Se for escolhido crédito não há desconto. Se for escolhido débito será dado um desconto de 5%.Exiba uma mensagem informando o total a pagar, o desconto e a forma e pagamento escolhida.  -->
+
+    <label for="valorProduto">Valor do Produto:</label>
+    <input type="text" id="valorProduto"><br><br>
+
+        <label for="Quantidade">Quantidade:</label>
+    <input type="text" id="Quantidade"><br><br>
+
+    <form>
+    <p>Escolha sua Forma de Pagamento:</p>
+    <input type="radio" id="debito" name="forma" value="Débito">
+    <label for="debito">Débito</label><br>
+
+    <input type="radio" id="pix" name="forma" value="Pix">
+    <label for="pix">Pix</label><br>
+
+    <input type="radio" id="credito" name="forma" value="Crédito">
+    <label for="credito">Crédito</label><br>
+</form><br>
+
+    <label>Total a Pagar:</label>
+    <label id="total">______________</label><br><br>
+
+    <label>Desconto:</label>
+    <label id="desconto">______________</label><br><br>
+
+    <label>Forma de pagamento:</label>
+    <label id="tipoPagamento">______________</label><br><br>
+
+    <button type="button" onclick="informar()">Calcular</button>
+
+    <a href="index4.html">Exercício 4</a>
+
+    <script src="Calculo.js"></script>
+</body>
+</html>
